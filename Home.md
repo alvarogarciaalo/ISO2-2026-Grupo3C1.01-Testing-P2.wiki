@@ -6,7 +6,7 @@
 * **Paso 3 (Implementación de pruebas JUnit y cobertura - Rama `hotfix`):** Carlos González Navarro y Álvaro García Alonso
 
 ## Documentación Teórica
-* **Documento de diseño de casos de prueba (PDF):** [Enlace al archivo ISO2-2026-Grupo3C1.01-Testing-P2.pdf]
+* **Documento de diseño de casos de prueba (PDF):** [https://acrobat.adobe.com/id/urn:aaid:sc:DEU1:958aaded-495c-414f-a184-c7414d3496d8]
 
 ---
 
